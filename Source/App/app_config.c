@@ -48,7 +48,7 @@
 #define HELP_TOKEN "--help"
 #define COLORH_TOKEN "--color-help"
 #define VERSION_TOKEN "--version"
-#define COMMAND_LINE_MAX_SIZE 2048
+#define COMMAND_LINE_MAX_SIZE 65536
 #define CONFIG_FILE_TOKEN "-c"
 #define CONFIG_FILE_LONG_TOKEN "--config"
 #define INPUT_FILE_TOKEN "-i"
